@@ -1,0 +1,2 @@
+# Agent instructions
+Read `SKILL.md` before producing or editing a video. Follow its visual-mix policy and QA gates. Do not turn every shot into a coded card or 3D render. Prefer generated photographic images and real footage for visual storytelling; use code-based 2D/3D only where it improves explanation. Keep a consistent series identity but vary shot composition and visual evidence. Do not skip preview inspection or claim unverified checks passed.
